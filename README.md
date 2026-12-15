@@ -1,3 +1,5 @@
+▶ Ver funcionando: https://cauanicordeiro.github.io/mundo-pet/
+
 # Mundo Pet — Agenda 🐾
 
 > Agenda de agendamentos de pet shop, organizada por período do dia.
